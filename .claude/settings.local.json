@@ -5,7 +5,15 @@
       "Bash(cat:*)",
       "Bash(git checkout:*)",
       "Bash(python:*)",
-      "Bash(npm run build)"
+      "Bash(npm run build)",
+      "Bash(node --version:*)",
+      "Bash(yarn --version)",
+      "Bash(npm --version:*)",
+      "Bash(ln:*)",
+      "Bash(bench --site learning.test install-app lms)",
+      "Bash(bench pip install:*)",
+      "Bash(docker:*)",
+      "Bash(bash:*)"
     ]
   }
 }
